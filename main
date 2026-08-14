@@ -1,0 +1,146 @@
+getgenv().Config = {
+    ["Auto Farming"] = true,
+
+    ["Settings"] = {
+        ["FPS Booster"] = false,
+    },
+
+    ["Melee"] = {
+        ["All Melee V1"] = true,
+        ["Superhuman"] = true,
+        ["Dragon Talon"] = true,
+        ["Sharkman Karate"] = true,
+        ["Electric Claw"] = true,
+        ["GodHuman"] = true,
+    },
+
+    ["Sword"] = {
+        ["All Sword"] = true,
+        ["Saber"] = true,
+        ["Pole"] = true,
+        ["Rengoku"] = true,
+        ["Midnight Blade"] = true,
+        ["Soul Cane"] = true,
+        ["Gravity Cane"] = true,
+        ["Dragon Trident"] = true,
+        ["Legendary Sword"] = true,
+        ["True Triple Katana"] = true,
+        ["Twin Hooks"]  = true,
+        ["Canvander"] = true,
+        ["Buddy Sword"] = true,
+        ["Hallow Scythe"] = true,
+        ["Yama"] = true,
+        ["Tushita"] = true,
+        ["Cursed Dual Katana"] = true,
+    },
+
+    ["Gun"] = {
+        ["All Gun"] = true,
+        ["Acidum Rifle"] = true,
+        ["Kabucha"] = true,
+        ["Serpent Bow"] = true,
+        ["Soul Guitar"] = true,
+    },
+
+    ["Race"] = {
+        ["Auto V2"] = true,
+        ["Auto V3"] = true,
+    },
+}
+
+local __v1 = {}
+__v1[3] = table["concat"]
+if not game:IsLoaded() then
+	repeat
+		game["Loaded"]:Wait()
+	until game:IsLoaded()
+end;
+local __v2 = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+getgenv().Config = {
+    ["Auto Farming"] = true,
+    ["Settings"] = {
+        ["FPS Booster"] = true,
+    } ,
+    ["Melee"] = {
+        ["All Melee V1"] = true,
+        ["Super Huamn"] = true,
+        ["Dragon Talon"] = true,
+        ["Sharkman Karate"] = true,
+        ["Elechic Claw"] = true,
+        ["GodHuman"] = true,
+    },
+    ["Sword"] = {
+        ["All Sword"] = true,
+        ["Saber"] = true,
+        ["Pole"] = true,
+        ["Rengoku"] = true,
+        ["Midnight Blade"] = true,
+        ["Soul Cane"] = true,
+        ["Gravity Cane"] = true,
+        ["Dragon Trident"] = true,
+        ["Legendary Sword"] = true,
+        ["True Triple Katana"] = true,
+        ["Twin Hooks"] = true,
+        ["Canvander"] = true,
+        ["Buddy Sword"] = true,
+        ["Hallow Scythe"] = true,
+        ["Yama"] = true,
+        ["Tushita"] = true,
+        ["Cursed Dual Katana"] = true,
+    },
+    ["Gun"] = {
+        ["All Gun"] = true,
+        ["Acidum Rifle"] = true,
+        ["Kabucha"] = true,
+        ["Serpent Bow"] = true,
+        ["Soul Guitar"] = true,
+    },
+    ["Race"] = {
+        ["Auto V2"] = true,
+        ["Auto V3"] = true,
+    },
+}
+if not getgenv()["Configs"] then
+    if getgenv().Config then
+        local __v3 = getgenv().Config
+        getgenv()["Configs"] = {
+            ["Quest"] = {
+                ["Evo Race V1"] = __v3.Race and __v3.Race["Auto V2"] or false,
+                ["Evo Race V2"] = __v3.Race and __v3.Race["Auto V3"] or false,
+                ["RGB Haki"] = true,
+                ["Pull Lerver"] = true
+            },
+            ["Sword"] = {},
+            ["Gun"] = {},
+            ["FPS Booster"] = __v3.Settings and __v3.Settings["FPS Booster"] or false
+        }
+
+        if __v3.Sword then
+            if __v3.Sword["All Sword"] then
+                getgenv()["Configs"]["Sword"] = {
+                    "Saber", "Pole (1st Form)", "Rengoku", "Midnight Blade",
+                    "Soul Cane", "Gravity Blade", "Yama", "Tushita", "Cursed Dual Katana"
+                }
+            else
+                local __v4 = {}
+                if __v3.Sword["Saber"] then table.insert(__v4, "Saber") end
+                if __v3.Sword["Pole"] then table.insert(__v4, "Pole (1st Form)") end
+                if __v3.Sword["Rengoku"] then table.insert(__v4, "Rengoku") end
+                if __v3.Sword["Midnight Blade"] then table.insert(__v4, "Midnight Blade") end
+                if __v3.Sword["Soul Cane"] then table.insert(__v4, "Soul Cane") end
+                if __v3.Sword["Yama"] then table.insert(__v4, "Yama") end
+                if __v3.Sword["Tushita"] then table.insert(__v4, "Tushita") end
+                if __v3.Sword["Cursed Dual Katana"] then table.insert(__v4, "Cursed Dual Katana") end
+                getgenv()["Configs"]["Sword"] = __v4
+            end
+        end
+
+        if __v3.Gun then
+            if __v3.Gun["All Gun"] then
+                getgenv()["Configs"]["Gun"] = {"Soul Guitar", "Kabucha", "Venom Bow"}
+            else
+                local __v5 = {}
+                if __v3.Gun["Soul Guitar"] then table.insert(__v5, "Soul Guitar") end
+                if __v3.Gun["Kabucha"] then table.insert(__v5, "Kabucha") end
+                if __v3.Gun["Serpent Bow"] then table.insert(__v5, "Venom Bow") end
+                getgenv()["Configs"]["Gun"] = __v5
